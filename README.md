@@ -1,6 +1,6 @@
-# Electro PI — Task Management API
+# Task Management API
 
-[![Tests](https://github.com/Omar-AAyman/electro-pi-task-management-api/actions/workflows/tests.yml/badge.svg)](https://github.com/Omar-AAyman/electro-pi-task-management-api/actions/workflows/tests.yml)
+[![Tests](https://github.com/Omar-AAyman/task-management-api/actions/workflows/tests.yml/badge.svg)](https://github.com/Omar-AAyman/task-management-api/actions/workflows/tests.yml)
 
 REST API for a simple task management system. Built with Laravel 13 and Sanctum.
 
